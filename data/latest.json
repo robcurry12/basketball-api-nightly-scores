@@ -1,18 +1,7 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-11-28T16:01:37.651Z",
+  "generated_at_utc": "2026-11-29T16:04:14.632Z",
   "rows": [
-    {
-      "player": "Adam Kemp",
-      "game_date": "2026-11-27",
-      "game_url": "https://www.flashscore.com/match/basketball/krosno-WOTk3dLH/wkk-wroclaw-v1ZXofL4/?mid=hbUXSL6E",
-      "minutes": "33:36",
-      "points": 6,
-      "rebounds": 15,
-      "assists": 1,
-      "steals": 0,
-      "turnovers": 0
-    },
     {
       "player": "Elijah Harkless",
       "game_date": "2026-11-28",
