@@ -1,17 +1,17 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-11-30T20:01:33.139Z",
+  "generated_at_utc": "2026-12-02T04:07:09.232Z",
   "rows": [
     {
       "player": "Elijah Harkless",
-      "game_date": "2026-11-30",
-      "game_url": "https://www.flashscore.com/match/basketball/detroit-pistons-UcjMRj6J/orlando-magic-QZMS36Dn/?mid=2gerMVzq",
-      "minutes": "12:23",
-      "points": 0,
-      "rebounds": 2,
-      "assists": 5,
-      "steals": 1,
-      "turnovers": 0
+      "game_date": "2026-12-01",
+      "game_url": "https://www.flashscore.com/match/basketball/denver-nuggets-CxvW27TI/detroit-pistons-UcjMRj6J/?mid=dfmhvVdR",
+      "minutes": "15:40",
+      "points": 3,
+      "rebounds": 3,
+      "assists": 6,
+      "steals": 2,
+      "turnovers": 2
     }
   ]
 }
