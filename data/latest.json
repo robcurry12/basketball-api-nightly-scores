@@ -1,7 +1,18 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-03T08:47:57.175Z",
+  "generated_at_utc": "2026-12-04T15:46:13.028Z",
   "rows": [
+    {
+      "player": "Chris McCullough",
+      "game_date": "2026-12-04",
+      "game_url": "https://www.flashscore.com/match/basketball/kcc-egis-zHyS35LD/seoul-thunders-bq6XAeIl/?mid=pfd0zw2M",
+      "minutes": "23:19",
+      "points": 10,
+      "rebounds": 5,
+      "assists": 1,
+      "steals": 1,
+      "turnovers": 0
+    },
     {
       "player": "Elijah Harkless",
       "game_date": "2026-12-03",
@@ -12,17 +23,6 @@
       "assists": 2,
       "steals": 0,
       "turnovers": 4
-    },
-    {
-      "player": "Ian Dubose",
-      "game_date": "2026-12-02",
-      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/vejen-th6Ifvpo/?mid=zBy69UCa",
-      "minutes": "12:55",
-      "points": 12,
-      "rebounds": 5,
-      "assists": 6,
-      "steals": 6,
-      "turnovers": 2
     }
   ]
 }
