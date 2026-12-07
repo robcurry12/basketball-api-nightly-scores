@@ -1,16 +1,27 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-06T16:13:28.968Z",
+  "generated_at_utc": "2026-12-07T20:37:24.174Z",
   "rows": [
     {
-      "player": "Brandon Randolph",
-      "game_date": "2026-12-05",
-      "game_url": "https://www.flashscore.com/match/basketball/chiba-rZwH8JWL/ibaraki-robots-Wjny0Yyb/?mid=MHdQbsAj",
-      "minutes": "32:28",
-      "points": 53,
+      "player": "Adam Kemp",
+      "game_date": "2026-12-06",
+      "game_url": "https://www.flashscore.com/match/basketball/krosno-WOTk3dLH/r-rzeszow-fT6gRfTk/?mid=WjpXpfSa",
+      "minutes": "29:57",
+      "points": 11,
       "rebounds": 7,
-      "assists": 2,
-      "steals": 1,
+      "assists": 1,
+      "steals": 2,
+      "turnovers": 0
+    },
+    {
+      "player": "Brandon Randolph",
+      "game_date": "2026-12-07",
+      "game_url": "https://www.flashscore.com/match/basketball/chiba-rZwH8JWL/shinshu-0AlC9aHF/?mid=OOoZYEiK",
+      "minutes": "25:28",
+      "points": 16,
+      "rebounds": 6,
+      "assists": 0,
+      "steals": 0,
       "turnovers": 2
     },
     {
@@ -23,6 +34,17 @@
       "assists": 2,
       "steals": 2,
       "turnovers": 2
+    },
+    {
+      "player": "Colbey Ross",
+      "game_date": "2026-12-06",
+      "game_url": "https://www.flashscore.com/match/basketball/pallacanestro-trieste-f7SJ0Orj/udine-42obriQL/?mid=hfzBFZPq",
+      "minutes": "30'",
+      "points": 6,
+      "rebounds": 1,
+      "assists": 10,
+      "steals": 1,
+      "turnovers": 1
     },
     {
       "player": "Elijah Harkless",
@@ -47,26 +69,37 @@
       "turnovers": 1
     },
     {
-      "player": "Khalid Moore",
-      "game_date": "2026-12-05",
-      "game_url": "https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/peristeri-Q96Izpwc/?mid=MaTvcd6F",
-      "minutes": "24:07",
-      "points": 7,
-      "rebounds": 1,
-      "assists": 1,
-      "steals": 1,
+      "player": "Malcolm Hill",
+      "game_date": "2026-12-06",
+      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/kk-bosna-fDSNcFi7/?mid=U5KaWPBt",
+      "minutes": "22:29",
+      "points": 5,
+      "rebounds": 6,
+      "assists": 0,
+      "steals": 2,
       "turnovers": 1
     },
     {
-      "player": "Luke Petrasek",
-      "game_date": "2026-12-05",
-      "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/obradoiro-cab-YRPggwMM/?mid=n5mx85Bb",
-      "minutes": "23:23",
+      "player": "Mark Smith",
+      "game_date": "2026-12-07",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/hiroshima-dragonflies-O2zklv01/?mid=nFfCRWqf",
+      "minutes": "29:50",
       "points": 23,
-      "rebounds": 5,
-      "assists": 1,
-      "steals": 1,
+      "rebounds": 6,
+      "assists": 8,
+      "steals": 0,
       "turnovers": 1
+    },
+    {
+      "player": "Sheldon Edwards",
+      "game_date": "2026-12-06",
+      "game_url": "https://www.flashscore.com/match/basketball/braunschweig-Kz1C1dQ6/frankfurt-zy99LdBD/?mid=8Etoh9R8",
+      "minutes": "28:45",
+      "points": 14,
+      "rebounds": 3,
+      "assists": 4,
+      "steals": 1,
+      "turnovers": 0
     }
   ]
 }
