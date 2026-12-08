@@ -1,18 +1,7 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-07T20:37:24.174Z",
+  "generated_at_utc": "2026-12-08T19:24:08.596Z",
   "rows": [
-    {
-      "player": "Adam Kemp",
-      "game_date": "2026-12-06",
-      "game_url": "https://www.flashscore.com/match/basketball/krosno-WOTk3dLH/r-rzeszow-fT6gRfTk/?mid=WjpXpfSa",
-      "minutes": "29:57",
-      "points": 11,
-      "rebounds": 7,
-      "assists": 1,
-      "steals": 2,
-      "turnovers": 0
-    },
     {
       "player": "Brandon Randolph",
       "game_date": "2026-12-07",
@@ -25,59 +14,15 @@
       "turnovers": 2
     },
     {
-      "player": "Chris McCullough",
-      "game_date": "2026-12-06",
-      "game_url": "https://www.flashscore.com/match/basketball/kogas-SOcl7DHD/seoul-thunders-bq6XAeIl/?mid=SzHCU7V0",
-      "minutes": "22:52",
-      "points": 8,
-      "rebounds": 10,
+      "player": "Luke Petrasek",
+      "game_date": "2026-12-08",
+      "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/slavia-prague-era-nbk-hOKbcTyq/?mid=IiI5cvsS",
+      "minutes": "27:15",
+      "points": 14,
+      "rebounds": 4,
       "assists": 2,
-      "steals": 2,
-      "turnovers": 2
-    },
-    {
-      "player": "Colbey Ross",
-      "game_date": "2026-12-06",
-      "game_url": "https://www.flashscore.com/match/basketball/pallacanestro-trieste-f7SJ0Orj/udine-42obriQL/?mid=hfzBFZPq",
-      "minutes": "30'",
-      "points": 6,
-      "rebounds": 1,
-      "assists": 10,
-      "steals": 1,
-      "turnovers": 1
-    },
-    {
-      "player": "Elijah Harkless",
-      "game_date": "2026-12-06",
-      "game_url": "https://www.flashscore.com/match/basketball/boston-celtics-KYD9hVEm/detroit-pistons-UcjMRj6J/?mid=p2It8jJD",
-      "minutes": "12:39",
-      "points": 0,
-      "rebounds": 1,
-      "assists": 2,
-      "steals": 2,
-      "turnovers": 2
-    },
-    {
-      "player": "Grant Anticevich",
-      "game_date": "2026-12-06",
-      "game_url": "https://www.flashscore.com/match/basketball/okapi-aalst-dI2iPEEM/zwolle-landstede-hammers-W2Xaz3C0/?mid=0G5YsJKt",
-      "minutes": "23:18",
-      "points": 9,
-      "rebounds": 7,
-      "assists": 0,
       "steals": 0,
-      "turnovers": 1
-    },
-    {
-      "player": "Malcolm Hill",
-      "game_date": "2026-12-06",
-      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/kk-bosna-fDSNcFi7/?mid=U5KaWPBt",
-      "minutes": "22:29",
-      "points": 5,
-      "rebounds": 6,
-      "assists": 0,
-      "steals": 2,
-      "turnovers": 1
+      "turnovers": 2
     },
     {
       "player": "Mark Smith",
@@ -89,17 +34,6 @@
       "assists": 8,
       "steals": 0,
       "turnovers": 1
-    },
-    {
-      "player": "Sheldon Edwards",
-      "game_date": "2026-12-06",
-      "game_url": "https://www.flashscore.com/match/basketball/braunschweig-Kz1C1dQ6/frankfurt-zy99LdBD/?mid=8Etoh9R8",
-      "minutes": "28:45",
-      "points": 14,
-      "rebounds": 3,
-      "assists": 4,
-      "steals": 1,
-      "turnovers": 0
     }
   ]
 }
