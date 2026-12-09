@@ -1,16 +1,27 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-08T19:24:08.596Z",
+  "generated_at_utc": "2026-12-09T22:11:45.287Z",
   "rows": [
     {
-      "player": "Brandon Randolph",
-      "game_date": "2026-12-07",
-      "game_url": "https://www.flashscore.com/match/basketball/chiba-rZwH8JWL/shinshu-0AlC9aHF/?mid=OOoZYEiK",
-      "minutes": "25:28",
-      "points": 16,
-      "rebounds": 6,
+      "player": "Chris McCullough",
+      "game_date": "2026-12-09",
+      "game_url": "https://www.flashscore.com/match/basketball/kcc-egis-zHyS35LD/seoul-thunders-bq6XAeIl/?mid=4z1pq7pf",
+      "minutes": "27:31",
+      "points": 15,
+      "rebounds": 3,
       "assists": 0,
-      "steals": 0,
+      "steals": 2,
+      "turnovers": 1
+    },
+    {
+      "player": "Ian Dubose",
+      "game_date": "2026-12-09",
+      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/landau-lions-IVNl3wpI/?mid=zX2OvRUh",
+      "minutes": "27:27",
+      "points": 24,
+      "rebounds": 6,
+      "assists": 4,
+      "steals": 1,
       "turnovers": 2
     },
     {
@@ -25,15 +36,15 @@
       "turnovers": 2
     },
     {
-      "player": "Mark Smith",
-      "game_date": "2026-12-07",
-      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/hiroshima-dragonflies-O2zklv01/?mid=nFfCRWqf",
-      "minutes": "29:50",
-      "points": 23,
-      "rebounds": 6,
-      "assists": 8,
+      "player": "Malcolm Hill",
+      "game_date": "2026-12-09",
+      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/venezia-nR1rGe9M/?mid=fivc8mtT",
+      "minutes": "12:31",
+      "points": 0,
+      "rebounds": 0,
+      "assists": 1,
       "steals": 0,
-      "turnovers": 1
+      "turnovers": 0
     }
   ]
 }
