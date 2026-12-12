@@ -1,27 +1,27 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-10T23:50:08.594Z",
+  "generated_at_utc": "2026-12-12T00:17:09.692Z",
   "rows": [
     {
-      "player": "Chris McCullough",
-      "game_date": "2026-12-09",
-      "game_url": "https://www.flashscore.com/match/basketball/kcc-egis-zHyS35LD/seoul-thunders-bq6XAeIl/?mid=4z1pq7pf",
-      "minutes": "27:31",
-      "points": 15,
-      "rebounds": 3,
-      "assists": 0,
+      "player": "Ian Dubose",
+      "game_date": "2026-12-11",
+      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/bc-copenhagen-IalsSv7A/?mid=zLKoqbP6",
+      "minutes": "7:56",
+      "points": 4,
+      "rebounds": 2,
+      "assists": 2,
       "steals": 2,
       "turnovers": 1
     },
     {
-      "player": "Ian Dubose",
-      "game_date": "2026-12-09",
-      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/landau-lions-IVNl3wpI/?mid=zX2OvRUh",
-      "minutes": "27:27",
-      "points": 24,
-      "rebounds": 6,
-      "assists": 4,
-      "steals": 1,
+      "player": "Jarrett Culver",
+      "game_date": "2026-12-11",
+      "game_url": "https://www.flashscore.com/match/basketball/altiri-chiba-2VaVmkFP/sendai-zsHYiPlb/?mid=KShKPAE6",
+      "minutes": "28:56",
+      "points": 18,
+      "rebounds": 9,
+      "assists": 2,
+      "steals": 0,
       "turnovers": 2
     },
     {
@@ -33,17 +33,6 @@
       "rebounds": 3,
       "assists": 0,
       "steals": 3,
-      "turnovers": 0
-    },
-    {
-      "player": "Malcolm Hill",
-      "game_date": "2026-12-09",
-      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/venezia-nR1rGe9M/?mid=fivc8mtT",
-      "minutes": "12:31",
-      "points": 0,
-      "rebounds": 0,
-      "assists": 1,
-      "steals": 0,
       "turnovers": 0
     }
   ]
