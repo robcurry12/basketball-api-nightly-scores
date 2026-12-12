@@ -1,7 +1,40 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-12T00:17:09.692Z",
+  "generated_at_utc": "2026-12-12T22:58:58.311Z",
   "rows": [
+    {
+      "player": "Brandon Randolph",
+      "game_date": "2026-12-12",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/chiba-rZwH8JWL/?mid=IPZ7zSSO",
+      "minutes": "26:44",
+      "points": 24,
+      "rebounds": 4,
+      "assists": 2,
+      "steals": 1,
+      "turnovers": 1
+    },
+    {
+      "player": "Chris McCullough",
+      "game_date": "2026-12-12",
+      "game_url": "https://www.flashscore.com/match/basketball/seoul-thunders-bq6XAeIl/wonju-db-promy-pldXEHfR/?mid=f7vQepUa",
+      "minutes": "18:05",
+      "points": 8,
+      "rebounds": 5,
+      "assists": 0,
+      "steals": 2,
+      "turnovers": 1
+    },
+    {
+      "player": "Grant Anticevich",
+      "game_date": "2026-12-12",
+      "game_url": "https://www.flashscore.com/match/basketball/feyenoord-dQxcwPsl/okapi-aalst-dI2iPEEM/?mid=jL4TjE3B",
+      "minutes": "26:34",
+      "points": 5,
+      "rebounds": 6,
+      "assists": 2,
+      "steals": 1,
+      "turnovers": 0
+    },
     {
       "player": "Ian Dubose",
       "game_date": "2026-12-11",
@@ -25,15 +58,26 @@
       "turnovers": 2
     },
     {
-      "player": "Luke Petrasek",
-      "game_date": "2026-12-10",
-      "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/rio-breogan-tW3U1TQ8/?mid=8CTdXLvA",
-      "minutes": "26:03",
-      "points": 15,
-      "rebounds": 3,
-      "assists": 0,
-      "steals": 3,
-      "turnovers": 0
+      "player": "Khalid Moore",
+      "game_date": "2026-12-12",
+      "game_url": "https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/maroussi-K8AGZZPg/?mid=463CBeL8",
+      "minutes": "23:25",
+      "points": 9,
+      "rebounds": 5,
+      "assists": 2,
+      "steals": 1,
+      "turnovers": 2
+    },
+    {
+      "player": "Mark Smith",
+      "game_date": "2026-12-12",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/chiba-rZwH8JWL/?mid=IPZ7zSSO",
+      "minutes": "33:24",
+      "points": 27,
+      "rebounds": 6,
+      "assists": 5,
+      "steals": 4,
+      "turnovers": 4
     }
   ]
 }
