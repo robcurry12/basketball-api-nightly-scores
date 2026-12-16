@@ -1,17 +1,39 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-16T02:52:30.488Z",
+  "generated_at_utc": "2026-12-16T17:51:44.160Z",
   "rows": [
     {
-      "player": "Chris McCullough",
-      "game_date": "2026-12-14",
-      "game_url": "https://www.flashscore.com/match/basketball/lg-sakers-fBat9Zn1/seoul-thunders-bq6XAeIl/?mid=IHwcAqqg",
-      "minutes": "17:02",
-      "points": 13,
-      "rebounds": 3,
-      "assists": 2,
+      "player": "Brandon Randolph",
+      "game_date": "2026-12-16",
+      "game_url": "https://www.flashscore.com/match/basketball/chiba-rZwH8JWL/nagoya-dolphins-M3zqCKFG/?mid=pA488ffE",
+      "minutes": "29:27",
+      "points": 29,
+      "rebounds": 1,
+      "assists": 0,
       "steals": 0,
-      "turnovers": 0
+      "turnovers": 4
+    },
+    {
+      "player": "Jarrett Culver",
+      "game_date": "2026-12-16",
+      "game_url": "https://www.flashscore.com/match/basketball/levanga-hokkaido-AL8SDto4/sendai-zsHYiPlb/?mid=dpKC8Cv8",
+      "minutes": "25:55",
+      "points": 27,
+      "rebounds": 3,
+      "assists": 5,
+      "steals": 1,
+      "turnovers": 2
+    },
+    {
+      "player": "Mark Smith",
+      "game_date": "2026-12-16",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/neophoenix-0xWNl13T/?mid=dWdfajH0",
+      "minutes": "31:27",
+      "points": 18,
+      "rebounds": 4,
+      "assists": 4,
+      "steals": 1,
+      "turnovers": 4
     }
   ]
 }
