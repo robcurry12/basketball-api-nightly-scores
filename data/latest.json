@@ -1,17 +1,28 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-17T14:02:46.486Z",
+  "generated_at_utc": "2026-12-18T13:42:58.157Z",
   "rows": [
     {
       "player": "Brandon Randolph",
-      "game_date": "2026-12-16",
-      "game_url": "https://www.flashscore.com/match/basketball/chiba-rZwH8JWL/nagoya-dolphins-M3zqCKFG/?mid=pA488ffE",
-      "minutes": "29:27",
+      "game_date": "2026-12-18",
+      "game_url": "https://www.flashscore.com/match/basketball/chiba-rZwH8JWL/yokohama-MJk8Au29/?mid=Q5c1F27b",
+      "minutes": "29:49",
       "points": 29,
-      "rebounds": 1,
-      "assists": 0,
+      "rebounds": 4,
+      "assists": 4,
+      "steals": 1,
+      "turnovers": 5
+    },
+    {
+      "player": "Chris McCullough",
+      "game_date": "2026-12-18",
+      "game_url": "https://www.flashscore.com/match/basketball/goyang-sono-lYbp8g27/seoul-thunders-bq6XAeIl/?mid=0ODUOrbn",
+      "minutes": "27:11",
+      "points": 7,
+      "rebounds": 7,
+      "assists": 2,
       "steals": 0,
-      "turnovers": 4
+      "turnovers": 3
     },
     {
       "player": "Elijah Harkless",
@@ -21,61 +32,6 @@
       "points": 0,
       "rebounds": 0,
       "assists": 0,
-      "steals": 0,
-      "turnovers": 0
-    },
-    {
-      "player": "Ian Dubose",
-      "game_date": "2026-12-16",
-      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/bc-prievidza-0Awz50IM/?mid=hWa7DQ5K",
-      "minutes": "25:26",
-      "points": 12,
-      "rebounds": 4,
-      "assists": 7,
-      "steals": 0,
-      "turnovers": 2
-    },
-    {
-      "player": "Jarrett Culver",
-      "game_date": "2026-12-16",
-      "game_url": "https://www.flashscore.com/match/basketball/levanga-hokkaido-AL8SDto4/sendai-zsHYiPlb/?mid=dpKC8Cv8",
-      "minutes": "25:55",
-      "points": 27,
-      "rebounds": 3,
-      "assists": 5,
-      "steals": 1,
-      "turnovers": 2
-    },
-    {
-      "player": "Malcolm Hill",
-      "game_date": "2026-12-16",
-      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/siauliai-xG6QEcED/?mid=dCvURYxJ",
-      "minutes": "28:37",
-      "points": 26,
-      "rebounds": 6,
-      "assists": 2,
-      "steals": 1,
-      "turnovers": 0
-    },
-    {
-      "player": "Mark Smith",
-      "game_date": "2026-12-16",
-      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/neophoenix-0xWNl13T/?mid=dWdfajH0",
-      "minutes": "31:27",
-      "points": 18,
-      "rebounds": 4,
-      "assists": 4,
-      "steals": 1,
-      "turnovers": 4
-    },
-    {
-      "player": "Sheldon Edwards",
-      "game_date": "2026-12-16",
-      "game_url": "https://www.flashscore.com/match/basketball/alba-berlin-ncLyc03K/braunschweig-Kz1C1dQ6/?mid=vZOXVIA6",
-      "minutes": "11:39",
-      "points": 6,
-      "rebounds": 1,
-      "assists": 2,
       "steals": 0,
       "turnovers": 0
     }
