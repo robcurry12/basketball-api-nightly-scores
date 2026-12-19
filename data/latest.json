@@ -1,7 +1,18 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-18T13:42:58.157Z",
+  "generated_at_utc": "2026-12-19T13:01:04.894Z",
   "rows": [
+    {
+      "player": "Adam Kemp",
+      "game_date": "2026-12-18",
+      "game_url": "https://www.flashscore.com/match/basketball/krosno-WOTk3dLH/starogard-gdanski-f1YRIjxG/?mid=6PrC2Jg2",
+      "minutes": "28:24",
+      "points": 9,
+      "rebounds": 13,
+      "assists": 0,
+      "steals": 0,
+      "turnovers": 1
+    },
     {
       "player": "Brandon Randolph",
       "game_date": "2026-12-18",
@@ -25,15 +36,48 @@
       "turnovers": 3
     },
     {
-      "player": "Elijah Harkless",
-      "game_date": "2026-12-17",
-      "game_url": "https://www.flashscore.com/match/basketball/detroit-pistons-UcjMRj6J/phoenix-suns-M1Gy2pra/?mid=vZCVX29r",
-      "minutes": "01:37",
-      "points": 0,
-      "rebounds": 0,
-      "assists": 0,
+      "player": "Elijah Hughes",
+      "game_date": "2026-12-18",
+      "game_url": "https://www.flashscore.com/match/basketball/hamburg-towers-zyBCtTHn/ludwigsburg-rZFPnFXL/?mid=naSuUduJ",
+      "minutes": "25:27",
+      "points": 15,
+      "rebounds": 1,
+      "assists": 1,
       "steals": 0,
-      "turnovers": 0
+      "turnovers": 1
+    },
+    {
+      "player": "Jarrett Culver",
+      "game_date": "2026-12-19",
+      "game_url": "https://www.flashscore.com/match/basketball/alvark-tokyo-4r8WC00A/sendai-zsHYiPlb/?mid=UaNaXzTq",
+      "minutes": "32:60",
+      "points": 26,
+      "rebounds": 8,
+      "assists": 2,
+      "steals": 0,
+      "turnovers": 5
+    },
+    {
+      "player": "Mark Smith",
+      "game_date": "2026-12-19",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/ibaraki-robots-Wjny0Yyb/?mid=C0YLvJzA",
+      "minutes": "31:13",
+      "points": 19,
+      "rebounds": 5,
+      "assists": 4,
+      "steals": 2,
+      "turnovers": 3
+    },
+    {
+      "player": "Terry Roberts",
+      "game_date": "2026-12-18",
+      "game_url": "https://www.flashscore.com/match/basketball/caledonia-gladiators-KMjc1PwN/surrey-89ers-YPUfUVB7/?mid=I1JeqqMt",
+      "minutes": "32:22",
+      "points": 22,
+      "rebounds": 0,
+      "assists": 5,
+      "steals": 2,
+      "turnovers": 6
     }
   ]
 }
