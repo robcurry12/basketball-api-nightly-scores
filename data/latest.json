@@ -1,83 +1,39 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-19T13:01:04.894Z",
+  "generated_at_utc": "2026-12-20T13:06:47.136Z",
   "rows": [
     {
-      "player": "Adam Kemp",
-      "game_date": "2026-12-18",
-      "game_url": "https://www.flashscore.com/match/basketball/krosno-WOTk3dLH/starogard-gdanski-f1YRIjxG/?mid=6PrC2Jg2",
-      "minutes": "28:24",
-      "points": 9,
-      "rebounds": 13,
+      "player": "Jarrett Culver",
+      "game_date": "2026-12-20",
+      "game_url": "https://www.flashscore.com/match/basketball/alvark-tokyo-4r8WC00A/sendai-zsHYiPlb/?mid=bywUsqmJ",
+      "minutes": "33:33",
+      "points": 29,
+      "rebounds": 4,
+      "assists": 3,
+      "steals": 2,
+      "turnovers": 2
+    },
+    {
+      "player": "Khalid Moore",
+      "game_date": "2026-12-19",
+      "game_url": "https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/mykonos-Iqi5attH/?mid=8zE50VC7",
+      "minutes": "19:07",
+      "points": 4,
+      "rebounds": 4,
       "assists": 0,
       "steals": 0,
       "turnovers": 1
     },
     {
-      "player": "Brandon Randolph",
-      "game_date": "2026-12-18",
-      "game_url": "https://www.flashscore.com/match/basketball/chiba-rZwH8JWL/yokohama-MJk8Au29/?mid=Q5c1F27b",
-      "minutes": "29:49",
-      "points": 29,
-      "rebounds": 4,
-      "assists": 4,
-      "steals": 1,
-      "turnovers": 5
-    },
-    {
-      "player": "Chris McCullough",
-      "game_date": "2026-12-18",
-      "game_url": "https://www.flashscore.com/match/basketball/goyang-sono-lYbp8g27/seoul-thunders-bq6XAeIl/?mid=0ODUOrbn",
-      "minutes": "27:11",
-      "points": 7,
-      "rebounds": 7,
-      "assists": 2,
-      "steals": 0,
-      "turnovers": 3
-    },
-    {
-      "player": "Elijah Hughes",
-      "game_date": "2026-12-18",
-      "game_url": "https://www.flashscore.com/match/basketball/hamburg-towers-zyBCtTHn/ludwigsburg-rZFPnFXL/?mid=naSuUduJ",
-      "minutes": "25:27",
-      "points": 15,
-      "rebounds": 1,
-      "assists": 1,
-      "steals": 0,
-      "turnovers": 1
-    },
-    {
-      "player": "Jarrett Culver",
-      "game_date": "2026-12-19",
-      "game_url": "https://www.flashscore.com/match/basketball/alvark-tokyo-4r8WC00A/sendai-zsHYiPlb/?mid=UaNaXzTq",
-      "minutes": "32:60",
-      "points": 26,
-      "rebounds": 8,
-      "assists": 2,
-      "steals": 0,
-      "turnovers": 5
-    },
-    {
       "player": "Mark Smith",
-      "game_date": "2026-12-19",
-      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/ibaraki-robots-Wjny0Yyb/?mid=C0YLvJzA",
-      "minutes": "31:13",
-      "points": 19,
-      "rebounds": 5,
-      "assists": 4,
-      "steals": 2,
-      "turnovers": 3
-    },
-    {
-      "player": "Terry Roberts",
-      "game_date": "2026-12-18",
-      "game_url": "https://www.flashscore.com/match/basketball/caledonia-gladiators-KMjc1PwN/surrey-89ers-YPUfUVB7/?mid=I1JeqqMt",
-      "minutes": "32:22",
-      "points": 22,
-      "rebounds": 0,
-      "assists": 5,
-      "steals": 2,
-      "turnovers": 6
+      "game_date": "2026-12-20",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/ibaraki-robots-Wjny0Yyb/?mid=IcyEoRmf",
+      "minutes": "30:44",
+      "points": 14,
+      "rebounds": 12,
+      "assists": 3,
+      "steals": 3,
+      "turnovers": 4
     }
   ]
 }
