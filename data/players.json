@@ -1,5 +1,5 @@
 {
-    "generated_at_utc": "2026-11-21T16:42:26+00:00",
+    "generated_at_utc": "2026-12-21T22:15:35+00:00",
     "players": [
         {
             "label": "Adam Kemp",
@@ -30,11 +30,6 @@
             "label": "Cam Martin",
             "flashscore_slug": "martin-cameron",
             "flashscore_id": "KbQP8aQ1"
-        },
-        {
-            "label": "Cam Parker",
-            "flashscore_slug": "parker-cameron",
-            "flashscore_id": "tpeSWMqQ"
         },
         {
             "label": "Chris McCullough",
@@ -77,6 +72,11 @@
             "flashscore_id": "jgdmVGWh"
         },
         {
+            "label": "Jayden Pierre",
+            "flashscore_slug": "pierre-jayden",
+            "flashscore_id": "6kJnzTkf"
+        },
+        {
             "label": "Jordan Henderson",
             "flashscore_slug": "henderson-jordan",
             "flashscore_id": "6JUFFcWT"
@@ -85,6 +85,11 @@
             "label": "Keion Brooks Jr.",
             "flashscore_slug": "brooks-keion",
             "flashscore_id": "CxVYeobc"
+        },
+        {
+            "label": "Keyshawn Bryant",
+            "flashscore_slug": "bryant-keyshawn",
+            "flashscore_id": "YHh0Il6N"
         },
         {
             "label": "Khalid Moore",
@@ -113,13 +118,18 @@
         },
         {
             "label": "Noah Vonleh",
-            "flashscore_slug": "bryant-keyshawn",
-            "flashscore_id": "YHh0Il6N"
+            "flashscore_slug": "vonleh-noah",
+            "flashscore_id": "SML9cGEj"
         },
         {
             "label": "Norvel Pelle",
             "flashscore_slug": "pelle-norvel",
             "flashscore_id": "ngBd0LtJ"
+        },
+        {
+            "label": "Patrick Gardner",
+            "flashscore_slug": "gardner-patrick",
+            "flashscore_id": "fiDOU15M"
         },
         {
             "label": "Patrick McCaw",
@@ -135,11 +145,6 @@
             "label": "Sheldon Edwards",
             "flashscore_slug": "edwards-sheldon",
             "flashscore_id": "867u6xiC"
-        },
-        {
-            "label": "Simi Shittu",
-            "flashscore_slug": "simisola-shittu",
-            "flashscore_id": "tbgTUS16"
         },
         {
             "label": "Terry Roberts",
