@@ -1,105 +1,17 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-21T16:43:23.624Z",
+  "generated_at_utc": "2026-12-22T14:52:11.519Z",
   "rows": [
     {
       "player": "Chris McCullough",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/seoul-thunders-bq6XAeIl/suwon-kt-8UZZ1qjQ/?mid=hIzKMDYF",
-      "minutes": "23:57",
-      "points": 19,
-      "rebounds": 11,
-      "assists": 5,
-      "steals": 2,
-      "turnovers": 4
-    },
-    {
-      "player": "Colbey Ross",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/maxima-roma-G2XVt08c/pallacanestro-trieste-f7SJ0Orj/?mid=AXLbQjv2",
-      "minutes": "24'",
-      "points": 22,
-      "rebounds": 1,
-      "assists": 7,
-      "steals": 1,
-      "turnovers": 4
-    },
-    {
-      "player": "Grant Anticevich",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/kortrijk-d4speO1r/okapi-aalst-dI2iPEEM/?mid=KMiOyN9r",
-      "minutes": "28:13",
-      "points": 6,
-      "rebounds": 10,
-      "assists": 0,
-      "steals": 1,
-      "turnovers": 3
-    },
-    {
-      "player": "Jarrett Culver",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/alvark-tokyo-4r8WC00A/sendai-zsHYiPlb/?mid=bywUsqmJ",
-      "minutes": "33:33",
-      "points": 29,
-      "rebounds": 4,
-      "assists": 3,
-      "steals": 2,
-      "turnovers": 2
-    },
-    {
-      "player": "Luke Petrasek",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/barcelona-EDQLcAfL/bilbao-GWZ15Sne/?mid=Ornq2deL",
-      "minutes": "25:49",
-      "points": 11,
-      "rebounds": 2,
+      "game_date": "2026-12-22",
+      "game_url": "https://www.flashscore.com/match/basketball/mobis-phoebus-GzqLBy3r/seoul-thunders-bq6XAeIl/?mid=dSvcFVQk",
+      "minutes": "20:00",
+      "points": 14,
+      "rebounds": 12,
       "assists": 1,
       "steals": 0,
       "turnovers": 0
-    },
-    {
-      "player": "Malcolm Hill",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/zadar-4Itk3GMs/?mid=bkUSIeJD",
-      "minutes": "27:36",
-      "points": 13,
-      "rebounds": 4,
-      "assists": 4,
-      "steals": 2,
-      "turnovers": 0
-    },
-    {
-      "player": "Mark Smith",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/ibaraki-robots-Wjny0Yyb/?mid=IcyEoRmf",
-      "minutes": "30:44",
-      "points": 14,
-      "rebounds": 12,
-      "assists": 3,
-      "steals": 3,
-      "turnovers": 4
-    },
-    {
-      "player": "Sheldon Edwards",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/braunschweig-Kz1C1dQ6/ulm-fcks1zeJ/?mid=65noce95",
-      "minutes": "10:38",
-      "points": 3,
-      "rebounds": 0,
-      "assists": 0,
-      "steals": 0,
-      "turnovers": 0
-    },
-    {
-      "player": "Terry Roberts",
-      "game_date": "2026-12-20",
-      "game_url": "https://www.flashscore.com/match/basketball/caledonia-gladiators-KMjc1PwN/sheffield-sharks-bDk10qgT/?mid=WOPBu1L5",
-      "minutes": "24:06",
-      "points": 10,
-      "rebounds": 5,
-      "assists": 2,
-      "steals": 1,
-      "turnovers": 2
     }
   ]
 }
