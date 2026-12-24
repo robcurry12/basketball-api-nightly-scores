@@ -1,39 +1,39 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-23T14:42:48.156Z",
+  "generated_at_utc": "2026-12-24T14:42:37.949Z",
   "rows": [
     {
-      "player": "Chris McCullough",
-      "game_date": "2026-12-22",
-      "game_url": "https://www.flashscore.com/match/basketball/mobis-phoebus-GzqLBy3r/seoul-thunders-bq6XAeIl/?mid=dSvcFVQk",
-      "minutes": "20:00",
-      "points": 14,
-      "rebounds": 12,
-      "assists": 1,
-      "steals": 0,
+      "player": "Elijah Harkless",
+      "game_date": "2026-12-24",
+      "game_url": "https://www.flashscore.com/match/basketball/atlanta-hawks-xAO4gBas/detroit-pistons-UcjMRj6J/?mid=0OH7yxT1",
+      "minutes": "12:35",
+      "points": 4,
+      "rebounds": 0,
+      "assists": 2,
+      "steals": 1,
       "turnovers": 0
     },
     {
-      "player": "Jayden Pierre",
-      "game_date": "2026-12-22",
-      "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/igokea-bH3GbrA3/?mid=WYfIOGuR",
-      "minutes": "25:07",
-      "points": 10,
-      "rebounds": 3,
-      "assists": 1,
+      "player": "Ian Dubose",
+      "game_date": "2026-12-23",
+      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/yukatel-denizli-basket-fXRk4JY5/?mid=8p1Wx5a5",
+      "minutes": "21:24",
+      "points": 3,
+      "rebounds": 6,
+      "assists": 8,
       "steals": 0,
       "turnovers": 1
     },
     {
-      "player": "Luke Petrasek",
-      "game_date": "2026-12-22",
-      "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/igokea-bH3GbrA3/?mid=WYfIOGuR",
-      "minutes": "25:11",
-      "points": 6,
+      "player": "Malcolm Hill",
+      "game_date": "2026-12-23",
+      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/london-lions-2L6k5Rg4/?mid=QVtaGvZr",
+      "minutes": "23:13",
+      "points": 7,
       "rebounds": 2,
-      "assists": 2,
-      "steals": 3,
-      "turnovers": 1
+      "assists": 0,
+      "steals": 4,
+      "turnovers": 3
     }
   ]
 }
