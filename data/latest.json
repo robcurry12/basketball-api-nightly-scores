@@ -1,6 +1,6 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-24T14:42:37.949Z",
+  "generated_at_utc": "2026-12-25T14:35:33.218Z",
   "rows": [
     {
       "player": "Elijah Harkless",
@@ -12,28 +12,6 @@
       "assists": 2,
       "steals": 1,
       "turnovers": 0
-    },
-    {
-      "player": "Ian Dubose",
-      "game_date": "2026-12-23",
-      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/yukatel-denizli-basket-fXRk4JY5/?mid=8p1Wx5a5",
-      "minutes": "21:24",
-      "points": 3,
-      "rebounds": 6,
-      "assists": 8,
-      "steals": 0,
-      "turnovers": 1
-    },
-    {
-      "player": "Malcolm Hill",
-      "game_date": "2026-12-23",
-      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/london-lions-2L6k5Rg4/?mid=QVtaGvZr",
-      "minutes": "23:13",
-      "points": 7,
-      "rebounds": 2,
-      "assists": 0,
-      "steals": 4,
-      "turnovers": 3
     }
   ]
 }
