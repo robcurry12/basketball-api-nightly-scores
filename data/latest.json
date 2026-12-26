@@ -1,17 +1,39 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-25T14:35:33.218Z",
+  "generated_at_utc": "2026-12-26T14:00:47.277Z",
   "rows": [
     {
-      "player": "Elijah Harkless",
-      "game_date": "2026-12-24",
-      "game_url": "https://www.flashscore.com/match/basketball/atlanta-hawks-xAO4gBas/detroit-pistons-UcjMRj6J/?mid=0OH7yxT1",
-      "minutes": "12:35",
-      "points": 4,
-      "rebounds": 0,
+      "player": "Jarrett Culver",
+      "game_date": "2026-12-26",
+      "game_url": "https://www.flashscore.com/match/basketball/sendai-zsHYiPlb/yokohama-MJk8Au29/?mid=YRhbR21n",
+      "minutes": "24:31",
+      "points": 16,
+      "rebounds": 5,
+      "assists": 3,
+      "steals": 2,
+      "turnovers": 0
+    },
+    {
+      "player": "Mark Smith",
+      "game_date": "2026-12-26",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/toyama-W8Asj3JA/?mid=WvEQC3ng",
+      "minutes": "31:14",
+      "points": 23,
+      "rebounds": 3,
       "assists": 2,
       "steals": 1,
-      "turnovers": 0
+      "turnovers": 2
+    },
+    {
+      "player": "Patrick Gardner",
+      "game_date": "2026-12-26",
+      "game_url": "https://www.flashscore.com/match/basketball/fukushima-OKLCvSqd/koshigaya-alphas-UXm0eDo1/?mid=21smTGmA",
+      "minutes": "20:23",
+      "points": 23,
+      "rebounds": 6,
+      "assists": 0,
+      "steals": 1,
+      "turnovers": 1
     }
   ]
 }
