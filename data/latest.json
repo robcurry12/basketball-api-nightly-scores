@@ -1,39 +1,105 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-26T14:00:47.277Z",
+  "generated_at_utc": "2026-12-27T14:17:47.004Z",
   "rows": [
     {
-      "player": "Jarrett Culver",
+      "player": "Chris McCullough",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/kogas-SOcl7DHD/seoul-thunders-bq6XAeIl/?mid=bumGOfL0",
+      "minutes": "21:46",
+      "points": 6,
+      "rebounds": 2,
+      "assists": 0,
+      "steals": 0,
+      "turnovers": 3
+    },
+    {
+      "player": "Elijah Hughes",
       "game_date": "2026-12-26",
-      "game_url": "https://www.flashscore.com/match/basketball/sendai-zsHYiPlb/yokohama-MJk8Au29/?mid=YRhbR21n",
-      "minutes": "24:31",
-      "points": 16,
-      "rebounds": 5,
-      "assists": 3,
-      "steals": 2,
+      "game_url": "https://www.flashscore.com/match/basketball/frankfurt-zy99LdBD/ludwigsburg-rZFPnFXL/?mid=AZtIBfOb",
+      "minutes": "16:02",
+      "points": 4,
+      "rebounds": 3,
+      "assists": 1,
+      "steals": 1,
       "turnovers": 0
     },
     {
-      "player": "Mark Smith",
+      "player": "Grant Anticevich",
       "game_date": "2026-12-26",
-      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/toyama-W8Asj3JA/?mid=WvEQC3ng",
-      "minutes": "31:14",
-      "points": 23,
-      "rebounds": 3,
+      "game_url": "https://www.flashscore.com/match/basketball/antwerp-giants-E9uuQfaG/okapi-aalst-dI2iPEEM/?mid=Gpk3l0gl",
+      "minutes": "19:20",
+      "points": 4,
+      "rebounds": 6,
       "assists": 2,
+      "steals": 0,
+      "turnovers": 1
+    },
+    {
+      "player": "Jarrett Culver",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/sendai-zsHYiPlb/yokohama-MJk8Au29/?mid=MkzbzJ1E",
+      "minutes": "28:02",
+      "points": 27,
+      "rebounds": 9,
+      "assists": 6,
+      "steals": 2,
+      "turnovers": 1
+    },
+    {
+      "player": "Luke Petrasek",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/tenerife-OfgZ0mtF/?mid=dzDxko6C",
+      "minutes": "23:02",
+      "points": 4,
+      "rebounds": 2,
+      "assists": 1,
       "steals": 1,
+      "turnovers": 0
+    },
+    {
+      "player": "Malcolm Hill",
+      "game_date": "2026-12-26",
+      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/partizan-mozzart-bet-GAiz1YL6/?mid=ABhjJPUg",
+      "minutes": "29:23",
+      "points": 14,
+      "rebounds": 6,
+      "assists": 1,
+      "steals": 0,
       "turnovers": 2
     },
     {
+      "player": "Mark Smith",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/toyama-W8Asj3JA/?mid=GY0g7KXR",
+      "minutes": "32:60",
+      "points": 28,
+      "rebounds": 4,
+      "assists": 1,
+      "steals": 0,
+      "turnovers": 3
+    },
+    {
       "player": "Patrick Gardner",
-      "game_date": "2026-12-26",
-      "game_url": "https://www.flashscore.com/match/basketball/fukushima-OKLCvSqd/koshigaya-alphas-UXm0eDo1/?mid=21smTGmA",
-      "minutes": "20:23",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/fukushima-OKLCvSqd/koshigaya-alphas-UXm0eDo1/?mid=0bOzvY1S",
+      "minutes": "24:21",
       "points": 23,
       "rebounds": 6,
-      "assists": 0,
+      "assists": 1,
+      "steals": 0,
+      "turnovers": 3
+    },
+    {
+      "player": "Sheldon Edwards",
+      "game_date": "2026-12-26",
+      "game_url": "https://www.flashscore.com/match/basketball/braunschweig-Kz1C1dQ6/rostock-SnRANHqC/?mid=EVkgeZwI",
+      "minutes": "15:39",
+      "points": 16,
+      "rebounds": 1,
+      "assists": 1,
       "steals": 1,
-      "turnovers": 1
+      "turnovers": 2
     }
   ]
 }
