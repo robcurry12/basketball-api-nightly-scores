@@ -1,6 +1,6 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-27T14:17:47.004Z",
+  "generated_at_utc": "2026-12-28T17:34:03.568Z",
   "rows": [
     {
       "player": "Chris McCullough",
@@ -14,26 +14,26 @@
       "turnovers": 3
     },
     {
-      "player": "Elijah Hughes",
-      "game_date": "2026-12-26",
-      "game_url": "https://www.flashscore.com/match/basketball/frankfurt-zy99LdBD/ludwigsburg-rZFPnFXL/?mid=AZtIBfOb",
-      "minutes": "16:02",
-      "points": 4,
-      "rebounds": 3,
-      "assists": 1,
-      "steals": 1,
-      "turnovers": 0
+      "player": "Colbey Ross",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/pallacanestro-trieste-f7SJ0Orj/trento-ITNxcZJl/?mid=656StGI5",
+      "minutes": "27'",
+      "points": 15,
+      "rebounds": 2,
+      "assists": 7,
+      "steals": 0,
+      "turnovers": 6
     },
     {
-      "player": "Grant Anticevich",
-      "game_date": "2026-12-26",
-      "game_url": "https://www.flashscore.com/match/basketball/antwerp-giants-E9uuQfaG/okapi-aalst-dI2iPEEM/?mid=Gpk3l0gl",
-      "minutes": "19:20",
-      "points": 4,
-      "rebounds": 6,
-      "assists": 2,
-      "steals": 0,
-      "turnovers": 1
+      "player": "Ian Dubose",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/bakken-bears-vRsVzCMd/horsens-d4FzmOm8/?mid=zVs6EGfd",
+      "minutes": "25:25",
+      "points": 8,
+      "rebounds": 1,
+      "assists": 1,
+      "steals": 3,
+      "turnovers": 3
     },
     {
       "player": "Jarrett Culver",
@@ -47,6 +47,28 @@
       "turnovers": 1
     },
     {
+      "player": "Jayden Pierre",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/borac-mozzart-QZ3T2jwB/igokea-bH3GbrA3/?mid=SzN2waPN",
+      "minutes": "20:38",
+      "points": 9,
+      "rebounds": 0,
+      "assists": 2,
+      "steals": 3,
+      "turnovers": 2
+    },
+    {
+      "player": "Khalid Moore",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/as-karditsas-EHW5nnIO/doxa-lefkadas-0SuFkHq2/?mid=UqB4I3Yh",
+      "minutes": "26:45",
+      "points": 12,
+      "rebounds": 3,
+      "assists": 2,
+      "steals": 1,
+      "turnovers": 1
+    },
+    {
       "player": "Luke Petrasek",
       "game_date": "2026-12-27",
       "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/tenerife-OfgZ0mtF/?mid=dzDxko6C",
@@ -56,17 +78,6 @@
       "assists": 1,
       "steals": 1,
       "turnovers": 0
-    },
-    {
-      "player": "Malcolm Hill",
-      "game_date": "2026-12-26",
-      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/partizan-mozzart-bet-GAiz1YL6/?mid=ABhjJPUg",
-      "minutes": "29:23",
-      "points": 14,
-      "rebounds": 6,
-      "assists": 1,
-      "steals": 0,
-      "turnovers": 2
     },
     {
       "player": "Mark Smith",
@@ -91,14 +102,14 @@
       "turnovers": 3
     },
     {
-      "player": "Sheldon Edwards",
-      "game_date": "2026-12-26",
-      "game_url": "https://www.flashscore.com/match/basketball/braunschweig-Kz1C1dQ6/rostock-SnRANHqC/?mid=EVkgeZwI",
-      "minutes": "15:39",
-      "points": 16,
-      "rebounds": 1,
-      "assists": 1,
-      "steals": 1,
+      "player": "Terry Roberts",
+      "game_date": "2026-12-27",
+      "game_url": "https://www.flashscore.com/match/basketball/caledonia-gladiators-KMjc1PwN/liverpool-SMATsK2F/?mid=AZ4lxmWA",
+      "minutes": "26:14",
+      "points": 15,
+      "rebounds": 2,
+      "assists": 5,
+      "steals": 3,
       "turnovers": 2
     }
   ]
