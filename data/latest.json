@@ -1,50 +1,17 @@
 {
   "source": "github-actions",
-  "generated_at_utc": "2026-12-31T15:08:29.430Z",
+  "generated_at_utc": "2027-01-01T15:40:37.837Z",
   "rows": [
     {
-      "player": "Luke Petrasek",
-      "game_date": "2026-12-30",
-      "game_url": "https://www.flashscore.com/match/basketball/bilbao-GWZ15Sne/forca-lleida-djAofPme/?mid=t00I1OkI",
-      "minutes": "22:37",
-      "points": 9,
-      "rebounds": 2,
+      "player": "Chris McCullough",
+      "game_date": "2026-12-31",
+      "game_url": "https://www.flashscore.com/match/basketball/anyang-jungkwanjang-E7zW2PzK/seoul-thunders-bq6XAeIl/?mid=2Tm3ZBZI",
+      "minutes": "4:14",
+      "points": 2,
+      "rebounds": 1,
       "assists": 0,
-      "steals": 2,
-      "turnovers": 1
-    },
-    {
-      "player": "Malcolm Hill",
-      "game_date": "2026-12-30",
-      "game_url": "https://www.flashscore.com/match/basketball/csu-cluj-napoca-Iy6Md8xS/frankfurt-zy99LdBD/?mid=xWHxICRp",
-      "minutes": "31:34",
-      "points": 19,
-      "rebounds": 10,
-      "assists": 0,
-      "steals": 2,
-      "turnovers": 1
-    },
-    {
-      "player": "Mark Smith",
-      "game_date": "2026-12-30",
-      "game_url": "https://www.flashscore.com/match/basketball/akita-n3eKo3Id/nagasaki-OnJVHUCs/?mid=GjOWyWxJ",
-      "minutes": "32:01",
-      "points": 10,
-      "rebounds": 6,
-      "assists": 10,
       "steals": 0,
       "turnovers": 2
-    },
-    {
-      "player": "Sheldon Edwards",
-      "game_date": "2026-12-30",
-      "game_url": "https://www.flashscore.com/match/basketball/braunschweig-Kz1C1dQ6/hamburg-towers-zyBCtTHn/?mid=CMuXPpq9",
-      "minutes": "14:59",
-      "points": 9,
-      "rebounds": 0,
-      "assists": 0,
-      "steals": 2,
-      "turnovers": 1
     }
   ]
 }
